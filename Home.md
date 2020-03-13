@@ -6,4 +6,4 @@
 - [Extending and modifying components in production](https://design-system.service.gov.uk/get-started/extending-and-modifying-components/)
 
 ## Contents
-[CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
+* [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
