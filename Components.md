@@ -1,3 +1,7 @@
 # Components
 
+Components are reusable parts of the user interface that have been made to support a variety of applications.
+
+Individual components can be used in multiple different [patterns](https://github.com/smbc-digital/patterns) and contexts. For example, the [text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input) component can be used to ask for an email address, a National Insurance number or someone’s name.
+
 * [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
