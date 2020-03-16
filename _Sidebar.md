@@ -1,6 +1,7 @@
 * [Home](https://github.com/smbc-digital/stockportgov-design-system/wiki)
   - [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
   - [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
+    - [Checkboxes](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes)
     - [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
     - [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
     - [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
