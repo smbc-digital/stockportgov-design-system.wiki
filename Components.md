@@ -10,3 +10,4 @@ Individual components can be used in multiple different [patterns](https://githu
 * [Select](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select)
 * [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
 * [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
+* [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
