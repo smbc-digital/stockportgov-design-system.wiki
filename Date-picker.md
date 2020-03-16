@@ -5,7 +5,16 @@ Date pickers will use the [text input component](https://github.com/smbc-digital
 
 # Appearance
 **Google Chrome:**
+<br/>
+<br/>
+[[/images/DatePicker/chrome.png|Google Chrome date picker appearance]]
 
 **Mozilla Firefox:**
+<br/>
+<br/>
+[[/images/DatePicker/firefox.png|Mozilla Firefox date picker appearance]]
 
 **Microsoft Edge:**
+<br/>
+<br/>
+[[/images/DatePicker/edge.png|Microsoft Edge date picker appearance]]
