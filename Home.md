@@ -8,4 +8,4 @@
 ## Contents
 * [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
 * [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
-* [Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Versioning)
+* [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Versioning)
