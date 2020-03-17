@@ -9,6 +9,7 @@
     - [Select](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select)
     - [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
     - [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
+    - [Warning text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Warning-text)
   - [Technical Decisions](https://github.com/smbc-digital/stockportgov-design-system/wiki/Technical-Decisions)
     - [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
     - [Git Workflow](https://github.com/smbc-digital/stockportgov-design-system/wiki/Git-Workflow)
