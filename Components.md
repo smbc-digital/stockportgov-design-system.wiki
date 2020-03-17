@@ -13,6 +13,7 @@ Individual components can be used in multiple different [patterns](https://githu
 * [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
 * [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
 * [Select](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select)
+* [Skip link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Skip-link)
 * [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
 * [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
 * [Warning text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Warning-text)
