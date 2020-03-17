@@ -8,6 +8,7 @@ Individual components can be used in multiple different [patterns](https://githu
 * [Button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Button)
 * [Checkboxes](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes)
 * [Date picker](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-picker)
+* [Details](https://github.com/smbc-digital/stockportgov-design-system/wiki/Details)
 * [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
 * [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
 * [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
