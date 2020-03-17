@@ -5,6 +5,7 @@
     - [Checkboxes](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes)
     - [Date picker](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-picker)
     - [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
+    - [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
     - [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
     - [Select](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select)
     - [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
