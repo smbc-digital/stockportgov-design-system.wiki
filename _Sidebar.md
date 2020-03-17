@@ -1,6 +1,6 @@
 * [Home](https://github.com/smbc-digital/stockportgov-design-system/wiki)
   - [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
-  - [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Versioning)
+  - [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Package-Versioning)
   - [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
     - [Button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Button)
     - [Checkboxes](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes)
