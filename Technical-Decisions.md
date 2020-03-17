@@ -7,5 +7,5 @@
 
 ## Development
 * [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
-* [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Package-Versioning)
 * [Git Workflow](https://github.com/smbc-digital/stockportgov-design-system/wiki/Git-Workflow)
+* [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Package-Versioning)
