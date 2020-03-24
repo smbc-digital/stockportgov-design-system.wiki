@@ -13,4 +13,4 @@ The body of form pages will follow this basic structure:
 
 ## Form page html template
 
-[/images/LayoutTemplates/form-page-template.html](Template here)
+[Template here](/images/LayoutTemplates/form-page-template.html)
