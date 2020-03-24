@@ -9,6 +9,6 @@ The body of success pages will follow this basic structure:
 * Headings and paragraph texts (as required) to describe what happens next
 * Footer
 
-## Success page html template
+## html template
 
 [Template here](https://raw.githubusercontent.com/wiki/smbc-digital/stockportgov-design-system/images/LayoutTemplates/confirmation-page.html)
