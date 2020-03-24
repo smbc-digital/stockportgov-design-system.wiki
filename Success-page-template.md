@@ -1,4 +1,4 @@
-# Form page template
+# Success page template
 
 The body of success pages will follow this basic structure:
 * Skip to main content link
