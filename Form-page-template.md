@@ -11,6 +11,4 @@ The body of form pages will follow this basic structure:
   - Button ("Continue")
 * Footer
 
-## Form page html template
-
-[Template here](https://raw.githubusercontent.com/wiki/smbc-digital/stockportgov-design-system/images/LayoutTemplates/form-page-template.html)
+[Form page html template](https://raw.githubusercontent.com/wiki/smbc-digital/stockportgov-design-system/images/LayoutTemplates/form-page-template.html)
