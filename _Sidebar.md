@@ -15,7 +15,7 @@
   - [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
   - [Warning text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Warning-text)
 - [Layouts](https://github.com/smbc-digital/stockportgov-design-system/wiki/Layouts)
-  - [Confirmation page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Confirmation-page-template)
+  - [Confirmation page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
   - [Endpoint page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Endpoint-page-template)
   - [Form page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Form-page-template)
 - [Styles](https://github.com/smbc-digital/stockportgov-design-system/wiki/Styles)
