@@ -13,4 +13,4 @@ The body of form pages will follow this basic structure:
 
 ## Form page html template
 
-[Template here](/images/LayoutTemplates/form-page-template.html)
+[Template here](https://raw.githubusercontent.com/wiki/smbc-digital/stockportgov-design-system/images/LayoutTemplates/form-page-template.html)
