@@ -43,7 +43,7 @@ The body of form pages will follow this basic structure:
     <div class="govuk-width-container">
       <div class="govuk-phase-banner">
         <p class="govuk-phase-banner__content">
-          <strong class="govuk-tag govuk-phase-banner__content__tag">
+          <strong class="smbc-tag govuk-phase-banner__content__tag">
             alpha
           </strong>
           <span class="govuk-phase-banner__text">
