@@ -9,6 +9,7 @@
   - [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
   - [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
   - [Panel](https://github.com/smbc-digital/stockportgov-design-system/wiki/Panel)
+  - [Phase banner](https://github.com/smbc-digital/stockportgov-design-system/wiki/Phase-banner)
   - [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
   - [Select](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select)
   - [Skip link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Skip-link)
