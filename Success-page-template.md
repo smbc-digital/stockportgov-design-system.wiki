@@ -6,6 +6,7 @@ The body of success pages will follow this basic structure:
   - For forms of more than 5 pages, the Header will contain the name of the Service
 * Phase banner (if required)
 * Panel component that includes reference numbers when applicable
+  - Must have the classes `smbc-panel` and `smbc-panel--confirmation`
 * Headings and paragraph texts (as required) to describe what happens next
 * Footer
 
