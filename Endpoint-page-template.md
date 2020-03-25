@@ -8,7 +8,7 @@ The body of endpoint pages will follow this basic structure:
 * Headings and paragraph texts (as required)
 * Footer
 
-```
+```html
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
