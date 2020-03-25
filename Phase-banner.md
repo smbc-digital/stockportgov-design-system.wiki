@@ -6,6 +6,6 @@ There are the following overrides that amend the [GOVUK guidelines for phase ban
 This class change:
 * `background-color`
 
-An example of how to implement the phase banner can be found in [Phase banner template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
+An example of how to implement the phase banner can be found in [Success page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
 
 [[/images/Phase banner/phase-banner.png|Phase banner appearance]]
