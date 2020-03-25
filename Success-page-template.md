@@ -53,7 +53,7 @@ The body of success pages will follow this basic structure:
       <main class="govuk-main-wrapper govuk-main-wrapper--l" id="main-content" role="main">
         <div class="govuk-grid-row">
           <div class="govuk-grid-column-two-thirds">
-            <div class="govuk-panel govuk-panel--confirmation">
+            <div class="smbc-panel smbc-panel--confirmation">
               <h1 class="govuk-panel__title">
                 Application complete
               </h1>
