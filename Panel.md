@@ -12,3 +12,5 @@ These classes change:
 * `text-align`
 
 An example of how to implement the panel can be found in [Success page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
+
+[[/images/Panel/Panel.png|Panel appearance]]
