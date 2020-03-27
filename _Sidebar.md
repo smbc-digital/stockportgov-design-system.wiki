@@ -7,6 +7,7 @@
   - [Details](https://github.com/smbc-digital/stockportgov-design-system/wiki/Details)
   - [Fieldset](https://github.com/smbc-digital/stockportgov-design-system/wiki/Fieldset)
   - [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
+  - [Header](https://github.com/smbc-digital/stockportgov-design-system/wiki/Header)
   - [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
   - [Panel](https://github.com/smbc-digital/stockportgov-design-system/wiki/Panel)
   - [Phase banner](https://github.com/smbc-digital/stockportgov-design-system/wiki/Phase-banner)
