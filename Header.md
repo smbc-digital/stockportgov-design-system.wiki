@@ -9,3 +9,5 @@ These classes changes:
 * `border-bottom`
 
 An example of how to implement the header can be found in [Success page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
+
+[[/images/Header/header.png|Header appearance]]
