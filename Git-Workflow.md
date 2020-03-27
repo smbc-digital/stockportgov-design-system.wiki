@@ -21,8 +21,8 @@
   - One branch per card - use the naming convention 'DS-[card number]' eg. 'DS-1758'
   - Remember to regularly merge DEVELOP into your branch as normal
   - Remember to update the layout-templates if you override or create new classes
-  - When card is complete, merge branch into DEVELOP
-  - **DELETE YOUR BRANCH** using `git push origin --delete [branch]`
+  - When a FEATURE is ready, initiate a pull request into RELEASE
+  - When the pull request has been accepted, **DELETE YOUR BRANCH** using `git push origin --delete [branch]`
 * **RELEASE branch** (singleton)
   - Can only merge via a pull request from DEVELOP or a RELEASE-FIX branch
   - When a release is ready to go into production, a pull request should be initiated into MASTER
@@ -45,23 +45,24 @@ _Assume for this example that the current major release is v1.0.0_
 1. New card 1967 is picked up by devs, it is a minor piece of work
 2. FEATURE branch 'DS-1967' is created off DEVELOP
 3. Work is done on the branch and desk-checked locally
-4. FEATURE branch 'DS-1967' is merged into DEVELOP
-5. FEATURE branch 'DS-1967' is deleted
-5. The decision is taken to prepare to release this work
-6. The version number of DEVELOP is incremented to v1.1.0
-7. A pull request is initiated from DEVELOP into RELEASE
-8. The code is reviewed and the pull request accepted
-9. The work is QA'd
-10. A fix is required before releasing
-11. RELEASE-FIX branch 'RELFIX-1.1.0' is created off RELEASE
-12. The fix is made and a pull request is initiated from 'RELFIX-1.1.0' into RELEASE
-13. The pull request is accepted and 'RELFIX-1.1.0' branch is deleted
-14. A pull request is initiated from RELEASE into MASTER
-15. The pull request is accepted
-16. RELEASE is merged into DEVELOP
-17. A hotfix is required in production
-18. HOTFIX branch 'FIX-1.1.0' is created off MASTER
-19. The fix is made and the version is incremented to v1.1.1
-20. A pull request is initiated from 'FIX-1.1.0' into MASTER
-21. The pull request is accepted and 'FIX-1.1.0' branch is deleted
-22. MASTER is merged into DEVELOP and a pull request initiated from MASTER into RELEASE 
+4. A pull request is initiated from FEATURE branch 'DS-1967' into DEVELOP
+5. The code is reviewed and the pull request accepted
+6. FEATURE branch 'DS-1967' is deleted
+7. The decision is taken to prepare to release this work
+8. The version number of DEVELOP is incremented to v1.1.0
+9. A pull request is initiated from DEVELOP into RELEASE
+10. The code is reviewed and the pull request accepted
+11. The work is QA'd
+12. A fix is required before releasing
+13. RELEASE-FIX branch 'RELFIX-1.1.0' is created off RELEASE
+14. The fix is made and a pull request is initiated from 'RELFIX-1.1.0' into RELEASE
+15. The pull request is accepted and 'RELFIX-1.1.0' branch is deleted
+16. A pull request is initiated from RELEASE into MASTER
+17. The pull request is accepted
+18. RELEASE is merged into DEVELOP
+19. A hotfix is required in production
+20. HOTFIX branch 'FIX-1.1.0' is created off MASTER
+21. The fix is made and the version is incremented to v1.1.1
+22. A pull request is initiated from 'FIX-1.1.0' into MASTER
+23. The pull request is accepted and 'FIX-1.1.0' branch is deleted
+24. MASTER is merged into DEVELOP and a pull request initiated from MASTER into RELEASE 
