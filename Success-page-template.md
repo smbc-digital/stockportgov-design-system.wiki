@@ -1,3 +1,16 @@
+# Success page template	
+
+The body of success pages will follow this basic structure:	
+* Skip to main content link	
+* Header	
+  - For forms of more than 5 pages, the Header will contain the name of the Service	
+* Phase banner (if required)	
+* Panel component that includes reference numbers when applicable	
+  - Must have the classes `smbc-panel` and `smbc-panel--confirmation`	
+* Headings and paragraph texts (as required) to describe what happens next	
+* Footer	
+
+```html
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -130,3 +143,4 @@
     <script src="/javascripts/example-149b2c1c72d42e5afd271c8a89fed638.js"></script>
   </body>
 </html>
+```
