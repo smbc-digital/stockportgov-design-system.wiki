@@ -20,6 +20,7 @@
 * **FEATURE branches** (scoped)
   - One branch per card - use the naming convention 'DS-[card number]' eg. 'DS-1758'
   - Remember to regularly merge DEVELOP into your branch as normal
+  - Remember to update the layout-templates if you override or create new classes
   - When card is complete, merge branch into DEVELOP
   - **DELETE YOUR BRANCH** using `git push origin --delete [branch]`
 * **RELEASE branch** (singleton)
