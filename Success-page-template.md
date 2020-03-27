@@ -74,11 +74,11 @@ The body of success pages will follow this basic structure:
       </main>
     </div>
 
-    <footer class="govuk-footer " role="contentinfo">
+    <footer class="smbc-footer " role="contentinfo">
       <div class="govuk-width-container ">
         <div class="govuk-footer__navigation">
           <div class="govuk-footer__section">
-            <ul class="govuk-footer__list govuk-footer__list--columns-2">
+            <ul class="govuk-grid-column-two-thirds govuk-footer__list govuk-footer__list--columns-2">
               <li class="govuk-footer__list-item">
                 <a class="govuk-footer__link" href="#1">
                   About our website
@@ -132,8 +132,8 @@ The body of success pages will follow this basic structure:
               Built by the <a href="http://www.digitalstockport.info" class="govuk-footer__link">Digital Team</a> of Stockport
             </span>
           </div>
-          <div class="govuk-footer__meta-item">
-            <a href="http://www.stockport.gov.uk"><img src="logo-stockport-full@2x.png" xlink:href="" class="govuk-header__logotype-crown" width="280" height="60"></image></a>
+          <div class="smbc-footer__meta-item-logo">
+            <a href="http://www.stockport.gov.uk" class="govuk-footer__link smbc-footer__logo"></a>
           </div>
         </div>
       </div>
