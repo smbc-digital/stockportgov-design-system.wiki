@@ -1,14 +1,3 @@
-# Endpoint page template
-
-The body of endpoint pages will follow this basic structure:
-* Skip to main content link
-* Header
-  - For forms of more than 5 pages, the Header will contain the name of the Service
-* Phase banner (if required)
-* Headings and paragraph texts (as required)
-* Footer
-
-```html
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,16 +8,12 @@ The body of endpoint pages will follow this basic structure:
   <body class="govuk-template__body  js-enabled">
     <script>document.body.className = ((document.body.className) ? document.body.className + ' js-enabled' : 'js-enabled');</script>
     <a href="#main-content" class="govuk-skip-link">Skip to main content</a>
-    <header class="govuk-header " role="banner" data-module="govuk-header">
-      <div class="govuk-header__container govuk-width-container">
+    <header class="smbc-header " role="banner" data-module="govuk-header">
+      <div class="smbc-header__container govuk-width-container">
         <div class="govuk-header__logo">
-          <a href="#" class="govuk-header__link govuk-header__link--homepage">
-            <span class="govuk-header__logotype">
-              <image src="logo-stockport-full@2x.png" xlink:href="" class="govuk-header__logotype-crown" width="180" height="32"></image>
-            </span>
-          </a>
+          <a href="https://www.stockport.gov.uk/" class="govuk-header__link smbc-header__logo"></a>
         </div>
-        <div class="govuk-header__content">
+        <div class="govuk-header__content" style="vertical-align: middle;">
           <a href="#" class="govuk-header__link govuk-header__link--service-name">
             Service name
           </a>
@@ -135,4 +120,3 @@ The body of endpoint pages will follow this basic structure:
     <script src="/javascripts/example-149b2c1c72d42e5afd271c8a89fed638.js"></script>
   </body>
 </html>
-```
