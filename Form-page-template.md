@@ -12,6 +12,7 @@ The body of form pages will follow this basic structure:
 * Footer
 
 ```html
+<!doctype html>
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
 
 <head>
@@ -104,71 +105,69 @@ The body of form pages will follow this basic structure:
         </main>
     </div>
 
-    <footer class="govuk-footer " role="contentinfo">
-        <div class="govuk-width-container ">
-            <div class="govuk-footer__navigation">
-                <div class="govuk-footer__section">
-                    <ul class="govuk-footer__list govuk-footer__list--columns-2">
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#1">
-                                About our website
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#2">
-                                Contact us
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#3">
-                                Data protection
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#4">
-                                Freedom of information
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#5">
-                                Accessibility statement
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#6">
-                                How to find us
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#7">
-                                Terms and conditions
-                            </a>
-                        </li>
-                        <li class="govuk-footer__list-item">
-                            <a class="govuk-footer__link" href="#8">
-                                Website feedback
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <hr class="govuk-footer__section-break">
-            <div class="govuk-footer__meta">
-                <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
-                    <div class="govuk-footer__meta-custom">
-                        &copy; 2020 Stockport Metropolitan Borough Council
-                    </div>
-                    <span class="govuk-footer__licence-description">
-                        Built by the <a href="http://www.digitalstockport.info" class="govuk-footer__link">Digital
-                            Team</a> of Stockport
-                    </span>
-                </div>
-                <div class="govuk-footer__meta-item">
-                    <a href="http://www.stockport.gov.uk"><img src="logo-stockport-full@2x.png" xlink:href=""
-                            class="govuk-header__logotype-crown" width="280" height="60"></image></a>
-                </div>
-            </div>
+    <footer class="smbc-footer " role="contentinfo">
+      <div class="govuk-width-container ">
+        <div class="govuk-footer__navigation">
+          <div class="govuk-footer__section">
+            <ul class="govuk-grid-column-two-thirds govuk-footer__list govuk-footer__list--columns-2">
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#1">
+                  About our website
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#2">
+                  Contact us
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#3">
+                  Data protection
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#4">
+                  Freedom of information
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#5">
+                  Accessibility statement
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#6">
+                  How to find us
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#7">
+                  Terms and conditions
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#8">
+                  Website feedback
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
+        <hr class="govuk-footer__section-break">
+        <div class="govuk-footer__meta">
+          <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+            <div class="govuk-footer__meta-custom">
+              &copy; 2020 Stockport Metropolitan Borough Council
+            </div>
+            <span class="govuk-footer__licence-description">
+              Built by the <a href="http://www.digitalstockport.info" class="govuk-footer__link">Digital Team</a> of Stockport
+            </span>
+          </div>
+          <div class="smbc-footer__meta-item-logo">
+            <a href="http://www.stockport.gov.uk" class="govuk-footer__link smbc-footer__logo"></a>
+          </div>
+        </div>
+      </div>
     </footer>
 
     <script src="/javascripts/vendor/iframeResizer.contentWindow.js"></script>
