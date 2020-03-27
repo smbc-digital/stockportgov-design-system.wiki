@@ -1,3 +1,14 @@
+# Endpoint page template
+
+The body of endpoint pages will follow this basic structure:
+* Skip to main content link
+* Header
+  - For forms of more than 5 pages, the Header will contain the name of the Service
+* Phase banner (if required)
+* Headings and paragraph texts (as required)
+* Footer
+
+```html
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -120,3 +131,4 @@
     <script src="/javascripts/example-149b2c1c72d42e5afd271c8a89fed638.js"></script>
   </body>
 </html>
+```
