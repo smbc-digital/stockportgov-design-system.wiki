@@ -9,22 +9,28 @@ The body of endpoint pages will follow this basic structure:
 * Footer
 
 ```html
+<!doctype html>
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
   <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0c0c"> 
     <link href="https://stockportgov-design-system.s3-eu-west-1.amazonaws.com/int/1.0.0/smbc-frontend.min.css" rel="stylesheet" />
     <script src="/javascripts/vendor/modernizr.js"></script>
   </head>
 
-  <body class="govuk-template__body  js-enabled">
+  <body class="govuk-template__body">
     <script>document.body.className = ((document.body.className) ? document.body.className + ' js-enabled' : 'js-enabled');</script>
     <a href="#main-content" class="govuk-skip-link">Skip to main content</a>
-    <header class="smbc-header " role="banner" data-module="govuk-header">
-      <div class="smbc-header__container govuk-width-container">
+    <header class="govuk-header " role="banner" data-module="govuk-header">
+      <div class="govuk-header__container govuk-width-container">
         <div class="govuk-header__logo">
-          <a href="https://www.stockport.gov.uk/" class="govuk-header__link smbc-header__logo"></a>
+          <a href="#" class="govuk-header__link govuk-header__link--homepage">
+            <span class="govuk-header__logotype">
+              <image src="logo-stockport-full@2x.png" xlink:href="" class="govuk-header__logotype-crown" width="180" height="32"></image>
+            </span>
+          </a>
         </div>
-        <div class="govuk-header__content" style="vertical-align: middle;">
+        <div class="govuk-header__content">
           <a href="#" class="govuk-header__link govuk-header__link--service-name">
             Service name
           </a>
@@ -35,7 +41,7 @@ The body of endpoint pages will follow this basic structure:
     <div class="govuk-width-container">
       <div class="govuk-phase-banner">
         <p class="govuk-phase-banner__content">
-          <strong class="smbc-tag govuk-phase-banner__content__tag">
+          <strong class="govuk-tag govuk-phase-banner__content__tag">
             alpha
           </strong>
           <span class="govuk-phase-banner__text">
@@ -62,11 +68,11 @@ The body of endpoint pages will follow this basic structure:
       </main>
     </div>
 
-    <footer class="govuk-footer " role="contentinfo">
+    <footer class="smbc-footer " role="contentinfo">
       <div class="govuk-width-container ">
         <div class="govuk-footer__navigation">
           <div class="govuk-footer__section">
-            <ul class="govuk-footer__list govuk-footer__list--columns-2">
+            <ul class="govuk-grid-column-two-thirds govuk-footer__list govuk-footer__list--columns-2">
               <li class="govuk-footer__list-item">
                 <a class="govuk-footer__link" href="#1">
                   About our website
@@ -87,41 +93,41 @@ The body of endpoint pages will follow this basic structure:
                   Freedom of information
                 </a>
               </li>
-                <li class="govuk-footer__list-item">
-                  <a class="govuk-footer__link" href="#5">
-                    Accessibility statement
-                  </a>
-                </li>
-                <li class="govuk-footer__list-item">
-                  <a class="govuk-footer__link" href="#6">
-                    How to find us
-                  </a>
-                </li>
-                <li class="govuk-footer__list-item">
-                  <a class="govuk-footer__link" href="#7">
-                    Terms and conditions
-                  </a>
-                </li>
-                <li class="govuk-footer__list-item">
-                  <a class="govuk-footer__link" href="#8">
-                    Website feedback
-                  </a>
-                </li>
-              </ul>
-            </div>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#5">
+                  Accessibility statement
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#6">
+                  How to find us
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#7">
+                  Terms and conditions
+                </a>
+              </li>
+              <li class="govuk-footer__list-item">
+                <a class="govuk-footer__link" href="#8">
+                  Website feedback
+                </a>
+              </li>
+            </ul>
           </div>
-          <hr class="govuk-footer__section-break">
-          <div class="govuk-footer__meta">
-            <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
-              <div class="govuk-footer__meta-custom">
-                &copy; 2020 Stockport Metropolitan Borough Council
-              </div>
-              <span class="govuk-footer__licence-description">
-                Built by the <a href="http://www.digitalstockport.info" class="govuk-footer__link">Digital Team</a> of Stockport
-              </span>
+        </div>
+        <hr class="govuk-footer__section-break">
+        <div class="govuk-footer__meta">
+          <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+            <div class="govuk-footer__meta-custom">
+              &copy; 2020 Stockport Metropolitan Borough Council
             </div>
-          <div class="govuk-footer__meta-item">
-            <a href="http://www.stockport.gov.uk"><img src="logo-stockport-full@2x.png" xlink:href="" class="govuk-header__logotype-crown" width="280" height="60"></image></a>
+            <span class="govuk-footer__licence-description">
+              Built by the <a href="http://www.digitalstockport.info" class="govuk-footer__link">Digital Team</a> of Stockport
+            </span>
+          </div>
+          <div class="smbc-footer__meta-item-logo">
+            <a href="http://www.stockport.gov.uk" class="govuk-footer__link smbc-footer__logo"></a>
           </div>
         </div>
       </div>
