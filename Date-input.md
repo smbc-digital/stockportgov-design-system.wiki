@@ -1,0 +1,3 @@
+# Date input
+
+There are no overrides for date input. Implementation should follow the [GOV.UK guidelines for date input](https://design-system.service.gov.uk/components/date-input/).
