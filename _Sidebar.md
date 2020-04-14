@@ -7,6 +7,7 @@
   - [Date input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-input)
   - [Date picker](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-picker)
   - [Details](https://github.com/smbc-digital/stockportgov-design-system/wiki/Details)
+  - [Error message](https://github.com/smbc-digital/stockportgov-design-system/wiki/Error-message)
   - [Error summary](https://github.com/smbc-digital/stockportgov-design-system/wiki/Error-summary)
   - [Fieldset](https://github.com/smbc-digital/stockportgov-design-system/wiki/Fieldset)
   - [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
