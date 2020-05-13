@@ -1,6 +1,6 @@
-# This is a design system for common styles, components and patterns for designing Stockport applications
+## This is a design system for common styles, components and patterns for designing Stockport applications
 
-## Contents
+### Contents
 * [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
 * [Layouts](https://github.com/smbc-digital/stockportgov-design-system/wiki/Layouts)
 * [Styles](https://github.com/smbc-digital/stockportgov-design-system/wiki/Styles)
