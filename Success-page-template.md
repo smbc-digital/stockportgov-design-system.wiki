@@ -10,6 +10,15 @@ The body of success pages will follow this basic structure:
 * Headings and paragraph texts (as required) to describe what happens next	
 * Footer	
 
+## Override 
+
+Decision made: Override on the  govuk-panel__body to override font size to be 1.1875 rem and 1.31579 line height.
+
+![MicrosoftTeams-image (5)](https://user-images.githubusercontent.com/60506937/83876579-ff32a780-a730-11ea-8c1a-c0209f041f43.jpg)
+
+
+
+
 ```html
 <!doctype html>
 <html lang="en" class="govuk-template flexbox no-flexboxtweener">
