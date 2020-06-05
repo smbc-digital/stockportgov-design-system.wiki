@@ -1,5 +1,4 @@
 - [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
-  - [Add/remove a person](https://github.com/smbc-digital/stockportgov-design-system/wiki/Add-remove-a-person)
   - [Back link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Back-link)
   - [Breadcrumbs](https://github.com/smbc-digital/stockportgov-design-system/wiki/Breadcrumbs)
   - [Button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Button)
