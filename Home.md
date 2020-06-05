@@ -5,4 +5,6 @@
 * [Layouts](https://github.com/smbc-digital/stockportgov-design-system/wiki/Layouts)
 * [Styles](https://github.com/smbc-digital/stockportgov-design-system/wiki/Styles)
 * [Technical Decisions](https://github.com/smbc-digital/stockportgov-design-system/wiki/Technical-Decisions)
+* [Patterns](https://github.com/smbc-digital/patterns/wiki)
+
 
