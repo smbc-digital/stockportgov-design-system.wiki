@@ -2,7 +2,7 @@ This component was created before the implementation of the GOV.UK design system
 
 Further research is needed to develop and modify this component. 
 
-This component also includes the GOV.UK typography styling for [Link](https://design-system.service.gov.uk/styles/typography/#links).
+This component also includes the GOV.UK typography styling for [links](https://design-system.service.gov.uk/styles/typography/#links).
 
 <img width="374" alt="Screenshot 2020-06-05 at 14 22 04" src="https://user-images.githubusercontent.com/60506937/83881043-fc878080-a737-11ea-8a6d-dcadd1079a48.png">
 <br>
