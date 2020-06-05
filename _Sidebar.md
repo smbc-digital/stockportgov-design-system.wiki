@@ -44,4 +44,5 @@
   - [Pay](https://github.com/smbc-digital/Patterns/wiki/Pay)
   - [Phone and email](https://github.com/smbc-digital/Patterns/wiki/Phone-and-email)
   - [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
+  - [Street picker](https://github.com/smbc-digital/Patterns/wiki/Street-picker)  
   - [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
