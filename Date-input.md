@@ -4,5 +4,5 @@ There are no overrides for date input. Implementation should follow the [GOV.UK 
  
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)
 
-Examples of date input:
+Example of date input:
 [[/images/DateInput/DateInput.PNG|Example of date input]]
