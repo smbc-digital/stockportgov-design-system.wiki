@@ -6,3 +6,4 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 Example of date input:
 
+[[/images/DateInput/DateInput.PNG|Example of date input]]
