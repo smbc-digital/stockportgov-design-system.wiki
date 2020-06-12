@@ -6,8 +6,8 @@ If a character count is needed by the service, implementation should follow the 
 
 Example of a text area with character count on a page:
 
-[[/images/Textbox/TextareaWithCharacterCount.png|Example of textarea with character count]]
+[[/images/Textarea/TextareaWithCharacterCount.png|Example of textarea with character count]]
 
 Example of a text area without character count on a page:
 
-[[/images/Textbox/TextareaWithoutCharacterCount.png|Example of textarea without character count]]
+[[/images/Textarea/TextareaWithoutCharacterCount.png|Example of textarea without character count]]
