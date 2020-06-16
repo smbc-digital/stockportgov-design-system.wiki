@@ -1,6 +1,6 @@
 # Map
 
-Maps are not covered within the GovUk Design System. Our maps use leaflet.js which mostly has its own classes which we have specific styling for. 
+Maps are not covered within the GOVUK Design System. Our maps use leaflet.js which mostly has its own classes which we have specific styling for. 
 
 In order to use the map and map-popup styling you need to add the `leaflet-map` class to the root div.
 
