@@ -45,7 +45,7 @@ Decision made: Override on the  govuk-panel__body to override font size to be 1.
           <a href="/" class="govuk-header__link smbc-header__link--homepage">STOCKPORT.GOV.UK</a>
         </div>
         <div class="govuk-header__content">
-          <a href="#" class="govuk-header__link govuk-header__link--service-name govuk-!-font-size-19">Get help applying for debt advice specialist</a>
+          <a href="#" class="govuk-header__link smbc-header__link--service-name">Get help applying for debt advice specialist</a>
         </div>
       </div>
     </header>
