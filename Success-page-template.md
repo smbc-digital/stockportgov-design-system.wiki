@@ -6,7 +6,8 @@ The body of success pages will follow this basic structure:
   - For forms of more than 5 pages, the Header will contain the name of the Service	
 * Phase banner (if required)	
 * Panel component that includes reference numbers when applicable	
-  - Must have the classes `smbc-panel` and `smbc-panel--confirmation`	
+  - Must have the classes `smbc-panel` and `smbc-panel--confirmation`
+  - Panel body content must have classe `smbc-panel__body`
 * Headings and paragraph texts (as required) to describe what happens next	
 * Footer	
 
@@ -63,7 +64,8 @@ Decision made: Override on the  govuk-panel__body to override font size to be 1.
           <div class="govuk-grid-column-two-thirds">
             <div class="smbc-panel smbc-panel--confirmation">
               <h1 class="govuk-panel__title">Application complete</h1>
-              <div class="govuk-panel__body">Your reference number<br><strong>HDJ2123F</strong></div>
+              <div class="govuk-body-l">Thank you for letting us know about</div>
+              <div class="smbc-panel__body">Your reference number<br><strong>HDJ2123F</strong></div>
             </div>
             <p class="smbc-body">We have sent you a confirmation email.</p>
             <h2 class="govuk-heading-m">What happens next</h2>
