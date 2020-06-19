@@ -20,5 +20,5 @@ The appearance of the date picker is decided by the browser.
 <br/>
 [[/images/DatePicker/edge.png|Microsoft Edge date picker appearance]]
 
-**IE11 & Safari desktop**
+**IE11 & Safari desktop:**
 These browsers do not support this feature and will render a simple textbox with placeholder text
