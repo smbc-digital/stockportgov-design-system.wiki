@@ -46,3 +46,4 @@
   - [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
   - [Street picker](https://github.com/smbc-digital/Patterns/wiki/Street-picker)  
   - [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
+  - [Preferred method of contact](https://github.com/smbc-digital/patterns/wiki/Preferred-method-of-contact)
