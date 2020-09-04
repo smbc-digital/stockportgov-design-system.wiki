@@ -38,6 +38,7 @@
   - [Add/remove person](https://github.com/smbc-digital/patterns/wiki/Add-or-remove-another-person)
   - [Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
   - [Book](https://github.com/smbc-digital/Patterns/wiki/Book)
+  - [Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
   - [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
   - [Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
   - [Name](https://github.com/smbc-digital/Patterns/wiki/Name)
