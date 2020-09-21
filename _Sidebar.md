@@ -15,6 +15,7 @@
   - [Header](https://github.com/smbc-digital/stockportgov-design-system/wiki/Header)
   - [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
   - [Map](https://github.com/smbc-digital/stockportgov-design-system/wiki/Map)
+  - [Multiple File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/Multiple-File-upload)
   - [Panel](https://github.com/smbc-digital/stockportgov-design-system/wiki/Panel)
   - [Phase banner](https://github.com/smbc-digital/stockportgov-design-system/wiki/Phase-banner)
   - [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
