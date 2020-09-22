@@ -33,6 +33,7 @@
   - [Typography](https://github.com/smbc-digital/stockportgov-design-system/wiki/Typography)
 - [Technical Decisions](https://github.com/smbc-digital/stockportgov-design-system/wiki/Technical-Decisions)
   - [CDN Access & Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/CDN-Access-&-Versioning)
+  - [Field lengths](https://github.com/smbc-digital/stockportgov-design-system/wiki/Field-lengths)
   - [Git Workflow](https://github.com/smbc-digital/stockportgov-design-system/wiki/Git-Workflow)
   - [Package Versioning](https://github.com/smbc-digital/stockportgov-design-system/wiki/Package-Versioning)
 - [Patterns](https://github.com/smbc-digital/patterns/wiki)
