@@ -1,0 +1,1 @@
+Time selection component usually paired with the calendar component when needed. 
