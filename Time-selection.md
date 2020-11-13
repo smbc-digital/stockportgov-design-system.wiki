@@ -1,1 +1,1 @@
-Time selection component usually paired with the calendar component when needed. 
+The time selection component should be paired with the calendar component when needed.
