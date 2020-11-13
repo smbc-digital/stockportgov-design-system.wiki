@@ -20,7 +20,7 @@ When using the calendar component, you should:
 - font size 20 (mobile), 24 (desktop)
 - font colour #0B0C0C
 
-** Days of the week:**
+**Days of the week:**
 
 - 25% opacity #188479 
 - font size 16(mobile), 18 (desktop)
@@ -71,3 +71,11 @@ When using the calendar component, you should:
 ## Examples
 
 [Axure mock-up - Book](https://l3h8xr.axshare.com/#id=nubagn)
+
+**Selected date**
+
+![Screenshot 2020-11-13 at 13 43 04](https://user-images.githubusercontent.com/60506937/99078520-6b55e900-25b6-11eb-8897-4006640a0c3e.png)
+
+**Hover state**
+
+![image](https://user-images.githubusercontent.com/60506937/99078840-f6cf7a00-25b6-11eb-9c79-64b8f923f2c8.png)
