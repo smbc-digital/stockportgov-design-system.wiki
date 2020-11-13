@@ -67,3 +67,7 @@ When using the calendar component, you should:
 - size 10x15px
 - colour #
 - clickable area 70x55px
+
+## Examples
+
+[Axure mock-up - Book](https://l3h8xr.axshare.com/#id=nubagn)
