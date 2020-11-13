@@ -24,6 +24,7 @@
   - [Skip link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Skip-link)
   - [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
   - [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
+  - [Time selection](https://github.com/smbc-digital/stockportgov-design-system/wiki/Time-selection)
   - [Warning text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Warning-text)
 - [Layouts](https://github.com/smbc-digital/stockportgov-design-system/wiki/Layouts)
   - [Endpoint page template](https://github.com/smbc-digital/stockportgov-design-system/wiki/Endpoint-page-template)
