@@ -12,3 +12,58 @@ When using the calendar component, you should:
 * use chevrons to allow the user to navigate between different months
 
 * when there’s a month with no available appointments the month will still be shown.
+
+## Styling
+
+**Month and year:**
+
+- font size 20 (mobile), 24 (desktop)
+- font colour #0B0C0C
+
+** Days of the week:**
+
+- 25% opacity #188479 
+- font size 16(mobile), 18 (desktop)
+- font colour #0B0C0C
+- size 48x48px
+
+
+**Calendar border:**
+
+- 2px width
+- colour: #0B0C0C
+
+**Selected dates:**
+
+- size 48x48px
+- colour #207EAB
+- font size 16 (mobile), 18 (desktop)
+- font colour #ffffff
+
+**Deselected dates:**
+
+- size 48x48px
+- colour #ffffff
+- font size 16 (mobile), 18 (desktop)
+- font colour #0B0C0C
+
+
+**Date hover state:**
+
+- size 48x48px
+- colour #207EAB at 20% opacity
+- font size 16 (mobile), 18 (desktop)
+- font colour #0B0C0C
+
+**Disabled dates:**
+
+- size 48x48px
+- colour #EBEBEB
+- font size 16 (mobile), 18 (desktop)
+- font colour #BCBCBC
+
+**Chevron:**
+
+- size 10x15px
+- colour #
+- clickable area 70x55px
