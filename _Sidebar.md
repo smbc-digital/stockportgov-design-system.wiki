@@ -2,6 +2,7 @@
   - [Back link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Back-link)
   - [Breadcrumbs](https://github.com/smbc-digital/stockportgov-design-system/wiki/Breadcrumbs)
   - [Button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Button)
+  - [Calendar](https://github.com/smbc-digital/stockportgov-design-system/wiki/Calendar)
   - [Character count](https://github.com/smbc-digital/stockportgov-design-system/wiki/Character-count)
   - [Checkboxes](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes)
   - [Date input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-input)
