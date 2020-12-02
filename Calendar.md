@@ -193,8 +193,8 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 
 **Selected date**
 
-![Screenshot 2020-11-13 at 13 43 04](https://user-images.githubusercontent.com/60506937/99078520-6b55e900-25b6-11eb-8897-4006640a0c3e.png)
+[[/images/Calendar/selected-date.jpg|Selected date]]
 
 **Hover state**
 
-![image](https://user-images.githubusercontent.com/60506937/99078840-f6cf7a00-25b6-11eb-9c79-64b8f923f2c8.png)
+[[/images/Calendar/hover-state.jpg|Hover state]]
