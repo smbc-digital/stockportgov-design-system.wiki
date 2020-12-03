@@ -28,4 +28,5 @@ Individual components can be used in multiple different [patterns](https://githu
 * [Skip link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Skip-link)
 * [Text area](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area)
 * [Text input](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input)
+* [Time selection](https://github.com/smbc-digital/stockportgov-design-system/wiki/Time-selection)
 * [Warning text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Warning-text)
