@@ -44,11 +44,11 @@ The time selection component should be paired with the calendar component when n
                     </div>    
 ```
 
-## Time of day
+## Time of day (Morning or Afternoon)
 
 ![time_of_day](https://user-images.githubusercontent.com/62244533/100992261-e07c6480-354b-11eb-9fd9-864e49a4413a.JPG)
 
 
 ## Selected time of day / Hover state
 
-[[/images/Calendar/hover-state.jpg|Hover state]]
+![time_of_day_pm](https://user-images.githubusercontent.com/62244533/100992539-33561c00-354c-11eb-9b9c-5de03a26098f.JPG)
