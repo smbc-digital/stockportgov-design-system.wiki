@@ -59,7 +59,7 @@ When using the time selection component, you should:
 
 ## Selected time of day / hover state
 
-![time_of_day_pm](https://user-images.githubusercontent.com/62244533/100992539-33561c00-354c-11eb-9b9c-5de03a26098f.JPG)
+![time_of_day_am](https://user-images.githubusercontent.com/62244533/100993517-6b119380-354d-11eb-91a1-47c4f054cb8b.JPG)
 
 ## Selected time
 
