@@ -57,4 +57,4 @@ The time selection component should be paired with the calendar component when n
 
 ## Selected time of day / Hover state
 
-![time_of_day_pm](https://user-images.githubusercontent.com/62244533/100992539-33561c00-354c-11eb-9b9c-5de03a26098f.JPG)
+![time](https://user-images.githubusercontent.com/62244533/100993010-c2633400-354c-11eb-9dd1-9cd616085aef.JPG)
