@@ -326,7 +326,7 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 </div>
 ```
 
-## Chevron hover state
+## Chevron hover state (desktop)
 
 [[/images/Calendar/chevron-hover-state.jpg|Chevron hover state]]
 
