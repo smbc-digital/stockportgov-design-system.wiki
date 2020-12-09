@@ -2,13 +2,7 @@
 
 Time selection is not covered within the GOVUK Design System. The time component can be used on it's own but it's more likely to be used in conjunction with the [calendar](https://github.com/smbc-digital/stockportgov-design-system/wiki/Calendar) component in forms that provide a booking service with appointment time selection, such as an appointment, a trip or a test.
 
-## How it works
-
-When using the time selection component, you should:
-
-* default to the ‘Morning’ tab if there are both morning and afternoon times available
-
-* default to the ‘Afternoon’ tab if there are no morning times available
+For further information on how the pattern behaviour should be implemented look at [book pattern](https://github.com/smbc-digital/Patterns/wiki/Book)
 
 ## Example implementation
 
