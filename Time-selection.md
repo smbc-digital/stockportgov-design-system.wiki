@@ -13,7 +13,7 @@ When using the time selection component, you should:
 ## Example implementation
 
 ### Implementation notes
-- This implementation assumes there will only every be 2 time periods to choose from (eg Morning/Afternoon or Day/Evening)
+- This implementation assumes there will only ever be 2 time periods to choose from (eg Morning/Afternoon or Day/Evening)
 - The number of 'divs' inside class ```smbc-time--body``` must always be divisible by 3. Where a div does not have a time to offer it can just be left empty.
 
 ```html
