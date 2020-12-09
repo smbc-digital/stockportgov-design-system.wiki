@@ -191,6 +191,10 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 </table>
 ```
 
+## Chevron hover state
+
+[[/images/Calendar/chevron-hover-state.jpg|Chevron hover state]]
+
 ## Selected date
 
 [[/images/Calendar/selected-date.jpg|Selected date]]
