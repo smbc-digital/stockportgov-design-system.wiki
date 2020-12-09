@@ -8,7 +8,7 @@ For further information on how the pattern behaviour should be implemented look 
 
 ### Implementation notes
 - This implementation assumes there will only ever be 2 time periods to choose from (eg Morning/Afternoon or Day/Evening)
-- The number of 'divs' inside class ```smbc-time--body``` must always be divisible by 3 and the label must have the appropriate override class (left/centre/right) for alignment. Where a div does not have a time to offer it can just be left empty.
+- The number of ```div``` inside class ```smbc-time--body``` must always be divisible by 3 and the ```label``` must have the appropriate override class (left/centre/right) for alignment. Where a div does not have a time to offer it can just be left empty.
 
 ```html
 <div class="smbc-time">
