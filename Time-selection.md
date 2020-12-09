@@ -1,6 +1,6 @@
 # Time Selection
 
-The time selection component should be paired with the calendar component when needed.
+Time selection is not covered within the GOVUK Design System. The time component can be used on it's own but it's more likely to be used in conjunction with the [calendar](https://github.com/smbc-digital/stockportgov-design-system/wiki/Calendar) component in forms that provide a booking service with appointment time selection, such as an appointment, a trip or a test.
 
 ## How it works
 
@@ -12,52 +12,53 @@ When using the time selection component, you should:
 
 ## Example implementation
 
+### Implementation notes
+- This implementation assumes there will only every be 2 time periods to choose from (eg Morning/Afternoon or Day/Evening)
+- The number of 'divs' inside class ```smbc-time--body``` must always be divisible by 3. Where a div does not have a time to offer it can just be left empty.
+
 ```html
-<div class="smbc-time-of-day govuk-!-padding-top-6">
-                        <div class="govuk-grid-column-one-half govuk-!-padding-0">
-                            <input type='radio' value='morning' name='time-of-day' id='morning'/>
-                            <label class="smbc-tab smbc-tab__right smbc-tab-label govuk-!-margin-right-2 govuk-!-padding-bottom-6 govuk-body govuk-!-font-weight-bold govuk-!-font-size-20 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='morning'>Morning</label>                        
-                        </div>
-                        <div class="govuk-grid-column-one-half govuk-!-padding-0">
-                            <input type='radio' value='afternoon' name='time-of-day'  id='afternoon'/>
-                            <label class="smbc-tab smbc-tab__left smbc-tab-label govuk-!-margin-left-2 govuk-!-padding-bottom-6 govuk-body govuk-!-font-weight-bold govuk-!-font-size-20 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='afternoon'>Afternoon</label>            
-                        </div>
-                    </div>
-                         
-                    <div class="smbc-time-selection govuk-!-margin-bottom-2 govuk-!-margin-top-6">
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4">
-                            <input type='radio' value='8:00am' name='time' id='8:00am'/>
-                            <label class="smbc-time smbc-time__1 govuk-body govuk-!-font-weight-bold govuk-!-font-size-18 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='8:00am'>8:00am</label>
-                        </div>
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4">
-                            <input type='radio' value='9:30am' name='time' id='9:30am'/>
-                            <label class="smbc-time smbc-time__2 govuk-body govuk-!-font-weight-bold govuk-!-font-size-18 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='9:30am'>9:30am</label>                
-                        </div>
-                        
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4">
-                            <input type='radio' value='10am' name='time' id='10am'/>
-                            <label class="smbc-time smbc-time__3 govuk-body govuk-!-font-weight-bold govuk-!-font-size-18 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='10am'>10am</label>
-                        </div>
-                     
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4">
-                            <input type='radio' value='10:30am' name='time' id='10:30am'/>
-                            <label class="smbc-time smbc-time__1 govuk-body govuk-!-font-weight-bold govuk-!-font-size-18 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='10:30am'>10:30am</label>
-                        </div>
-            
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4">
-                            <input type='radio' value='11am' name='time' id='11am'/>
-                            <label class="smbc-time smbc-time__2 govuk-body govuk-!-font-weight-bold govuk-!-font-size-18 govuk-!-margin-bottom-0 govuk-!-margin-top-0" for='11am'>11am</label>
-                        </div>
-                        <div class="govuk-grid-column-one-third govuk-!-padding-0 govuk-!-padding-bottom-4"></div>       
-                    </div>    
+<div class="smbc-time">
+    <div class="smbc-time__period">
+        <input class="smbc-time__input smbc-time__input--period" type='radio' value='morning' name='time-of-day' id='morning'/>
+        <label class="smbc-time__period-label smbc-time__period-label--left" for='morning'>Morning</label>                        
+    </div>
+    <div class="smbc-time__period">
+        <input class="smbc-time__input smbc-time__input--period" type='radio' value='afternoon' name='time-of-day'  id='afternoon'/>
+        <label class="smbc-time__period-label smbc-time__period-label--right" for='afternoon'>Afternoon</label>            
+    </div>
+</div>
+     
+<div class="smbc-time smbc-time--body">
+    <div class="smbc-time__time">
+        <input class="smbc-time__input smbc-time__input--time" type='radio' value='8:00am' name='time' id='8:00am'/>
+        <label class="smbc-time__time-label smbc-time__time-label--left" for='8:00am'>8:00am</label>
+    </div>
+    <div class="smbc-time__time">
+        <input class="smbc-time__input smbc-time__input--time" type='radio' value='9:30am' name='time' id='9:30am'/>
+        <label class="smbc-time__time-label smbc-time__time-label--centre" for='9:30am'>9:30am</label>                
+    </div>
+    <div class="smbc-time__time">
+        <input class="smbc-time__input smbc-time__input--time" type='radio' value='10am' name='time' id='10am'/>
+        <label class="smbc-time__time-label smbc-time__time-label--right" for='10am'>10am</label>
+    </div>
+    <div class="smbc-time__time">
+        <input class="smbc-time__input smbc-time__input--time" type='radio' value='10:30am' name='time' id='10:30am'/>
+        <label class="smbc-time__time-label smbc-time__time-label--left" for='10:30am'>10:30am</label>
+    </div>
+    <div class="smbc-time__time">
+        <input class="smbc-time__input smbc-time__input--time" type='radio' value='11am' name='time' id='11am'/>
+        <label class="smbc-time__time-label smbc-time__time-label--centre" for='11am'>11am</label>
+    </div>
+    <div class="smbc-time__time"></div>       
+</div>
 ```
 
-## Time of day (Morning or Afternoon)
+## Time period (eg. Morning or Afternoon)
 
 ![time_of_day](https://user-images.githubusercontent.com/62244533/100992261-e07c6480-354b-11eb-9fd9-864e49a4413a.JPG)
 
 
-## Selected time of day / hover state
+## Selected time period / hover state
 
 ![time_of_day_am](https://user-images.githubusercontent.com/62244533/100993517-6b119380-354d-11eb-91a1-47c4f054cb8b.JPG)
 
