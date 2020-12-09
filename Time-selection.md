@@ -12,38 +12,39 @@ For further information on how the pattern behaviour should be implemented look 
 
 ```html
 <div class="smbc-time">
-    <div class="smbc-time__period">
-        <input class="smbc-time__input smbc-time__input--period" type='radio' value='morning' name='time-of-day' id='morning'/>
-        <label class="smbc-time__period-label smbc-time__period-label--left" for='morning'>Morning</label>                        
+    <div class="smbc-time__header">
+        <div class="smbc-time__period">
+            <input class="smbc-time__period__input" type='radio' value='morning' name='time-of-day' id='morning'/>
+            <label class="smbc-time__period__label smbc-time__period__label--left" for='morning'>Morning</label>
+        </div>
+        <div class="smbc-time__period">
+            <input class="smbc-time__period__input" type='radio' value='afternoon' name='time-of-day'  id='afternoon'/>
+            <label class="smbc-time__period__label smbc-time__period__label--right" for='afternoon'>Afternoon</label>
+        </div>
     </div>
-    <div class="smbc-time__period">
-        <input class="smbc-time__input smbc-time__input--period" type='radio' value='afternoon' name='time-of-day'  id='afternoon'/>
-        <label class="smbc-time__period-label smbc-time__period-label--right" for='afternoon'>Afternoon</label>            
+    <div class="smbc-time__body">
+        <div class="smbc-time__time">
+            <input class="smbc-time__time__input" type='radio' value='8:00am' name='time' id='8:00am'/>
+            <label class="smbc-time__time__label smbc-time__time__label--left" for='8:00am'>8:00am</label>
+        </div>
+        <div class="smbc-time__time">
+            <input class="smbc-time__time__input" type='radio' value='9:30am' name='time' id='9:30am'/>
+            <label class="smbc-time__time__label smbc-time__time__label--centre" for='9:30am'>9:30am</label>                
+        </div>
+        <div class="smbc-time__time">
+            <input class="smbc-time__time__input" type='radio' value='10am' name='time' id='10am'/>
+            <label class="smbc-time__time__label smbc-time__time__label--right" for='10am'>10am</label>
+        </div>
+        <div class="smbc-time__time">
+            <input class="smbc-time__time__input" type='radio' value='10:30am' name='time' id='10:30am'/>
+            <label class="smbc-time__time__label smbc-time__time__label--left" for='10:30am'>10:30am</label>
+        </div>
+        <div class="smbc-time__time">
+            <input class="smbc-time__time__input" type='radio' value='11am' name='time' id='11am'/>
+            <label class="smbc-time__time__label smbc-time__time__label--centre" for='11am'>11am</label>
+        </div>
+        <div class="smbc-time__time"></div>       
     </div>
-</div>
-     
-<div class="smbc-time smbc-time--body">
-    <div class="smbc-time__time">
-        <input class="smbc-time__input smbc-time__input--time" type='radio' value='8:00am' name='time' id='8:00am'/>
-        <label class="smbc-time__time-label smbc-time__time-label--left" for='8:00am'>8:00am</label>
-    </div>
-    <div class="smbc-time__time">
-        <input class="smbc-time__input smbc-time__input--time" type='radio' value='9:30am' name='time' id='9:30am'/>
-        <label class="smbc-time__time-label smbc-time__time-label--centre" for='9:30am'>9:30am</label>                
-    </div>
-    <div class="smbc-time__time">
-        <input class="smbc-time__input smbc-time__input--time" type='radio' value='10am' name='time' id='10am'/>
-        <label class="smbc-time__time-label smbc-time__time-label--right" for='10am'>10am</label>
-    </div>
-    <div class="smbc-time__time">
-        <input class="smbc-time__input smbc-time__input--time" type='radio' value='10:30am' name='time' id='10:30am'/>
-        <label class="smbc-time__time-label smbc-time__time-label--left" for='10:30am'>10:30am</label>
-    </div>
-    <div class="smbc-time__time">
-        <input class="smbc-time__input smbc-time__input--time" type='radio' value='11am' name='time' id='11am'/>
-        <label class="smbc-time__time-label smbc-time__time-label--centre" for='11am'>11am</label>
-    </div>
-    <div class="smbc-time__time"></div>       
 </div>
 ```
 
