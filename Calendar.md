@@ -7,13 +7,13 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 ```html
 <div class="smbc-calendar smbc-calendar--header-border">
     <div class="smbc-calendar__header">
-        <button class="smbc-calendar__chevron-button smbc-calendar__chevron-button--left">
+        <button class="smbc-calendar__chevron-button">
             <div class="smbc-calendar__chevron-hover">
                 <span class="smbc-calendar__chevron-icon smbc-calendar__chevron-icon--left"></span>
             </div>
         </button>
         <p class="govuk-body smbc-calendar__header-text">March 2021</p>
-        <button class="smbc-calendar__chevron-button smbc-calendar__chevron-button--right">
+        <button class="smbc-calendar__chevron-button">
             <div class="smbc-calendar__chevron-hover smbc-calendar__chevron-hover--right">
                 <span class="smbc-calendar__chevron-icon smbc-calendar__chevron-icon--right"></span>
             </div>
