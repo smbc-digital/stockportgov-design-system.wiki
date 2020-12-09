@@ -340,6 +340,10 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 
 [[/images/Calendar/chevron-hover-state.jpg|Chevron hover state]]
 
+## One chevron only
+
+[[/images/Calendar/one-chevron.jpg|Right chevron only]]
+
 ## Selected date
 
 [[/images/Calendar/selected-date.jpg|Selected date]]
