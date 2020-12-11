@@ -170,7 +170,7 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
 ```html
 <div class="smbc-calendar">
     <div class="smbc-calendar__header">
-        <button class="smbc-calendar__header__button smbc-calendar__header__button--disabled"></button>
+        <div class="smbc-calendar__header__button smbc-calendar__header__button--disabled"></div>
         <p class="smbc-body smbc-calendar__header__text">March 2021</p>
         <button class="smbc-calendar__header__button">
             <span class="smbc-calendar__header__chevron smbc-calendar__header__chevron--right"></span>
