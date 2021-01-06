@@ -37,23 +37,23 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="1" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="1" name="date" />
                     <label class="smbc-calendar__label" for="1">1</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="2" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="2" name="date" />
                     <label class="smbc-calendar__label" for="2">2</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="3" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="3" name="date" />
                     <label class="smbc-calendar__label" for="3">3</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="4" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="4" name="date" />
                     <label class="smbc-calendar__label" for="4">4</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="5" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="5" name="date" />
                     <label class="smbc-calendar__label" for="5">5</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -65,11 +65,11 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="8" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="8" name="date" />
                     <label class="smbc-calendar__label" for="8">8</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="9" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="9" name="date" />
                     <label class="smbc-calendar__label" for="9">9</label>
                 </td>
                 <td class="smbc-calendar__cell">
@@ -77,11 +77,11 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
                     <label class="smbc-calendar__label" for="10">10</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="11" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="11" name="date" />
                     <label class="smbc-calendar__label" for="11">11</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="12" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="12" name="date" />
                     <label class="smbc-calendar__label" for="12">12</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -93,21 +93,21 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="15" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="15" name="date" />
                     <label class="smbc-calendar__label" for="15">15</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">16</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="17" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="17" name="date" />
                     <label class="smbc-calendar__label" for="17">17</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">18</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="19" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="19" name="date" />
                     <label class="smbc-calendar__label" for="19">19</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -125,11 +125,11 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">23</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="24" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="24" name="date" />
                     <label class="smbc-calendar__label" for="24">24</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="25" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="25" name="date" />
                     <label class="smbc-calendar__label" for="25">25</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -144,15 +144,15 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="29" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="29" name="date" />
                     <label class="smbc-calendar__label" for="29">29</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="30" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="30" name="date" />
                     <label class="smbc-calendar__label" for="30">30</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="31" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="31" name="date" />
                     <label class="smbc-calendar__label" for="31">31</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled"></td>
@@ -198,23 +198,23 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="1" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="1" name="date" />
                     <label class="smbc-calendar__label" for="1">1</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="2" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="2" name="date" />
                     <label class="smbc-calendar__label" for="2">2</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="3" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="3" name="date" />
                     <label class="smbc-calendar__label" for="3">3</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="4" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="4" name="date" />
                     <label class="smbc-calendar__label" for="4">4</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="5" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="5" name="date" />
                     <label class="smbc-calendar__label" for="5">5</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -226,23 +226,23 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="8" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="8" name="date" />
                     <label class="smbc-calendar__label" for="8">8</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="9" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="9" name="date" />
                     <label class="smbc-calendar__label" for="9">9</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="10" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="10" name="date" />
                     <label class="smbc-calendar__label" for="10">10</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="11" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="11" name="date" />
                     <label class="smbc-calendar__label" for="11">11</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="12" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="12" name="date" />
                     <label class="smbc-calendar__label" for="12">12</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -254,21 +254,21 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="15" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="15" name="date" />
                     <label class="smbc-calendar__label" for="15">15</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">16</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="17" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="17" name="date" />
                     <label class="smbc-calendar__label" for="17">17</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">18</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="19" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="19" name="date" />
                     <label class="smbc-calendar__label" for="19">19</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -286,11 +286,11 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
                     <span class="smbc-calendar__label smbc-calendar__label--disabled">23</span>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="24" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="24" name="date" />
                     <label class="smbc-calendar__label" for="24">24</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="25" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="25" name="date" />
                     <label class="smbc-calendar__label" for="25">25</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled">
@@ -305,15 +305,15 @@ Calendar is not covered within the GOVUK Design System. The calendar component s
             </tr>
             <tr>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="29" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="29" name="date" />
                     <label class="smbc-calendar__label" for="29">29</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="30" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="30" name="date" />
                     <label class="smbc-calendar__label" for="30">30</label>
                 </td>
                 <td class="smbc-calendar__cell">
-                    <input class="smbc-calendar__input" type="radio" id="31" name="date" />
+                    <input data-aria-controls="smbc-time-div" class="smbc-calendar__input" type="radio" id="31" name="date" />
                     <label class="smbc-calendar__label" for="31">31</label>
                 </td>
                 <td class="smbc-calendar__cell smbc-calendar__cell--disabled"></td>
