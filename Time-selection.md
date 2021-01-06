@@ -1,5 +1,14 @@
 # Time Selection
 
+## JS modules
+There is an associated JS module which handles showing/hiding the correct Morning or Afternoon section based on the time period selected. This works by ataching a data-module attribute to the `smbc-time` div.
+```
+data-module="smbc-time"
+```
+This data module works by using the `data-aria-controls` on the `smbc-time__period__input` radio input to show and hide the related time period for the selected day. The value of `data-aria-controls` is the id for the time period section div for that day. When the `Morning` radio input is selected, the JS will find the div by the `data-aria-controls` and make this visible and hide the afternoon slots.
+
+---
+
 Time selection is not covered within the GOVUK Design System. The time component can be used on it's own but it's more likely to be used in conjunction with the [calendar](https://github.com/smbc-digital/stockportgov-design-system/wiki/Calendar) component in forms that provide a booking service with appointment time selection, such as an appointment, a trip or a test.
 
 For further information on how the pattern behaviour should be implemented look at [book pattern](https://github.com/smbc-digital/Patterns/wiki/Book)
@@ -11,7 +20,7 @@ For further information on how the pattern behaviour should be implemented look 
 - The number of ```div``` inside class ```smbc-time--body``` must always be a multiple of 3 and the ```label``` must have the appropriate override class (left/centre/right) for alignment. Where a div does not have a time to offer it can just be left empty.
 
 ```html
-<div class="smbc-time">
+<div class="smbc-time" data-module="smbc-time">
     <div class="smbc-time__header">
         <div class="smbc-time__period">
             <input class="smbc-time__period__input" type='radio' value='morning' name='time-of-day' id='morning'/>
