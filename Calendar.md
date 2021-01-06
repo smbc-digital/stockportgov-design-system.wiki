@@ -1,5 +1,14 @@
 # Calendar
 
+## JS modules
+There is an associated JS module which handles showing/hiding the time element based on the selected day from the calendar. This works by ataching a data-module attribute to the parent div of smbc-calendar so it has access to smbc-calendar as well as the smbc-time. 
+```
+data-module="smbc-calendar"
+```
+This data module works by using the `data-aria-controls` on the `smbc-calendar__input` radio input to show and hide the related time for the selected day. The value of `data-aria-controls` is the id for the time section div for that day. When the input is selected, the JS will find the div by the `data-aria-controls` and make this visible and all other days time hidden.
+
+---
+
 Calendar is not covered within the GOVUK Design System. The calendar component should be used in forms that provide a booking service, such as an appointment, a trip or a test.
 
 ## Example implementation with left and right chevrons
