@@ -13,7 +13,7 @@ We've done some research on the GOV.UK design system and it seems they have a di
 * H2: "-m" = 24pt
 * H3: "-s" = 19pt 
 
-It's good to note that the full GOV.UK typography scale goes from 14px up to 80px on large screens. These headings sizes could be overridden to mostly used on IAG and start pages:
+It's good to note that the full GOV.UK typography scale goes from 14px up to 80px on large screens. These headings sizes could be overridden to mostly be used on IAG and start pages:
 
 * govuk-!-font-size-80
 * govuk-!-font-size-48
