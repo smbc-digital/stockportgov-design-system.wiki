@@ -34,6 +34,7 @@ For the My Account homepage, Log in page and Sign up page, the sizes are:
 
 ### Sign up page
 * Heading: 'Sign up for My Account' H1: "-xl" = 48px
+* Heading: 'How we use your data' H2: "-l" = 36px
 * Heading: 'With My Account you can:' H2: "-l" = 36px
 
 ### Log in page
