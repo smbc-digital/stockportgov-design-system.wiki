@@ -7,7 +7,7 @@ Changes that have been made:
 * The default bold font weight is now: `800`
 * An additional class has been added for paragraph text: `smbc-body`, that extends `govuk-body`, with a `line-height` of `1.5` for desktop and mobile.
 
-We've done some research on the GOV.UK design system and it seems they have a different set of rules for IAG/start pages and informs. This means that we have to adapt the current rules around headings H1, H2 and H3 for form designs. In order to match what GOV.UK do within there forms, we need to override the font size to:
+We've done some research on the GOV.UK design system and it seems they have a different set of rules for IAG/start pages and forms. This means that we have to adapt the current rules around headings H1, H2 and H3 for form designs. In order to match what GOV.UK do within there forms, we need to override the font size to:
 
 * H1: "-l" = 36pt
 * H2: "-m" = 24pt
@@ -23,3 +23,13 @@ It's good to note that the full GOV.UK typography scale goes from 14px up to 80p
 * govuk-!-font-size-19
 * govuk-!-font-size-16
 * govuk-!-font-size-14
+
+## My Account
+
+For the My Account homepage, the sizes are:
+
+### Log in to My Account 
+H1: "-xl" = 48px
+
+### Sign up to My Account
+H2: "-l" = 36px
