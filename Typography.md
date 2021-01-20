@@ -26,7 +26,7 @@ It's good to note that the full GOV.UK typography scale goes from 14px up to 80p
 
 ## My Account
 
-For the My Account homepage, Log in page and Sign up page, the sizes are:
+For the My Account homepage, Log in page and Sign up page, the heading sizes are:
 
 ### My Account homepage
 * Heading: 'Log in to My Account' H1: "-xl" = 48px
