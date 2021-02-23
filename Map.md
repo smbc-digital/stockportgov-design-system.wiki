@@ -11,3 +11,19 @@ In order to use the map and map-popup styling you need to add the `leaflet-map` 
 <script type='text/javascript' src='@Model.MainJSFile'></script>
 <script type='text/javascript' src='@Model.VendorJSFIle'></script>
 ```
+
+# Map popup
+
+```html
+<div class="smbc-map__item">
+  <div class="smbc-map__item__header__block">
+    <i class="fa fa-list smbc-map__item__header__block__icon" aria-hidden="true"></i>
+    <h2 class="smbc-map__item__header__block__title">Item title</h2>
+  </div>
+  <div class="smbc-map__item__body">
+    <p>Name: Test</p>
+    <p>Type: Test</p>
+    <a href="#" target="_blank">Further Information</a>
+  </div>
+</div>
+```
