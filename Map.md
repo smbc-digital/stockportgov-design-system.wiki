@@ -18,7 +18,7 @@ In order to use the map and map-popup styling you need to add the `leaflet-map` 
 <div class="smbc-map__item">
   <div class="smbc-map__item__header__block">
     <i class="fa fa-list smbc-map__item__header__block__icon" aria-hidden="true"></i>
-    <h2 class="smbc-map__item__header__block__title">Item title</h2>
+    <span class="smbc-map__item__header__block__title">Item title</span>
   </div>
   <div class="smbc-map__item__body">
     <p>Name: Test</p>
