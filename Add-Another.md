@@ -20,7 +20,7 @@ Use the add another component to let users add multiple items of the same thing.
                 }
               },
               {
-                "Type": "Textbox",
+                "Type": "Textarea",
                 "Properties": {
                   "QuestionId": "lastName",
                   "Label": "Last name",
