@@ -1,119 +1,25 @@
 # Add Another
 Use the add another component to let users add multiple items of the same thing. 
 
-# Json example
+# Implementation example
 ```html
-"Elements": [       
-        {
-          "Type": "AddAnother",
-          "Properties": {
-            "Label": "Person",
-            "QuestionId": "PersonId",
-            "Elements": [
-              {
-                "Type": "Textbox",
-                "Properties": {
-                  "QuestionId": "firstName",
-                  "Label": "First name",
-                  "MaxLength": 60,
-                  "Spellcheck": false
-                }
-              },
-              {
-                "Type": "Textarea",
-                "Properties": {
-                  "QuestionId": "lastName",
-                  "Label": "Last name",
-                  "MaxLength": 60,
-                  "Spellcheck": false
-                }
-              },
-              {
-                "Type": "DateInput",
-                "Properties": {
-                  "QuestionId": "dateOfBirth",
-                  "Label": "Date of birth",
-                  "Hint": "For example, 21 07 1998",
-                  "Numeric": true
-                }
-              },
-              {
-                "Type": "DatePicker",
-                "Properties": {
-                  "QuestionId": "datePicker",
-                  "Label": "Enter a date",
-                  "Hint": "For example, 03/06/2021"
-                }
-              },
-              {
-                "Type": "TimeInput",
-                "Properties": {
-                  "QuestionId": "timeInput",
-                  "Label": "Time",
-                  "Hint": "For example, 08:45am",
-                  "ValidationMessageInvalidTime": "Enter a valid time",
-                  "MaxLength": "2"
-                }
-              },
-              {
-                "Type": "Checkbox",
-                "Properties": {
-                  "Label": "Select days",
-                  "QuestionId": "checkbox",
-                  "Hint": "Select all that apply.",
-                  "Options": [
-                    {
-                      "Text": "Sunday",
-                      "Value": "sunday"
-                    },
-                    {
-                      "Text": "Tuesday",
-                      "Value": "tuesday"
-                    },
-                    {
-                      "Text": "Friday",
-                      "Value": "friday"
-                    }
-                  ]
-                }
-              },
-              {
-                "Type": "radio",
-                "Properties": {
-                  "Label": "Select a day",
-                  "QuestionId": "day",
-                  "Options": [
-                    {
-                      "Text": "Sunday",
-                      "Value": "sunday"
-                    },
-                    {
-                      "Text": "Tuesday",
-                      "Value": "tuesday"
-                    },
-                    {
-                      "Text": "Friday",
-                      "Value": "friday"
-                    }
-                  ]
-                }
-              }
-            ]
-          }
-        },
-        {
-          "Type": "P",
-          "Properties": {
-            "Text": "Have you added everyone?"
-          }
-        },
-        {
-          "Type": "Button",
-          "Properties": {
-            "ButtonId": "continue"
-          }
-        }
-      ],
+<fieldset class="smbc-add-another--fieldset govuk-fieldset">
+    <legend class="govuk-fieldset__legend smbc-add-another--legend govuk-fieldset__legend--m">
+        Person
+    </legend>
+<button data-prevent-double-click="true" class="govuk-button govuk-button--secondary smbc-button__remove--add-another" id="remove-0" name="remove-0" data-module="govuk-button">
+    Remove
+</button>
+
+
+<div class="govuk-form-group ">
+
+            <label class="govuk-label govuk-label--m" for="firstName:0:">
+            First name
+        </label>
+ <input class="govuk-input" id="firstName:0:" maxlength="60" name="firstName:0:" spellcheck="false" type="text" value="michael">
+</div>
+</fieldset>
 ```
 
 # Example
