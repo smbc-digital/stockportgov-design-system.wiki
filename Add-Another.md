@@ -1,6 +1,7 @@
 # Add Another
 Use the add another component to let users add multiple items of the same thing.
 
+# Json example
 ```html
 "Elements": [       
         {
