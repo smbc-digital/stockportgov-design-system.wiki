@@ -1,8 +1,8 @@
 # Add Another
-There are the following overrides that amend the [GOVUK guidelines for Add Another](https://moj-design-system.herokuapp.com/components/add-another):
-* replace the class `govuk-fieldset` with `smbc-add-another--fieldset`
-* replace the class `govuk-fieldset__legend` with `smbc-add-another--legend`
-* replace the class `govuk-button--secondary` with `smbc-button__remove--add-another`
+There are the following classes added :
+* append the class `smbc-add-another--fieldset`
+* append the class  `smbc-add-another--legend`
+* append the class  `smbc-button__remove--add-another`
 
 These classes changes:
 * `position, top , right` for remove button
