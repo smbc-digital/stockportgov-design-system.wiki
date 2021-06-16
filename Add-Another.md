@@ -5,7 +5,7 @@ There are the following overrides that amend the [GOVUK guidelines for Add Anoth
 * replace the class `govuk-button--secondary` with `smbc-button__remove--add-another`
 
 These classes changes:
-* `position, top , right for remove button`
+* `position, top , right' for remove button
 * `position` for fieldset
 * `margin-bottom, width and float` for legend
 
