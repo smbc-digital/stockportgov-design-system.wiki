@@ -11,21 +11,19 @@ These classes changes:
 
 # Implementation example
 ```html
-<fieldset class="smbc-add-another--fieldset govuk-fieldset">
-    <legend class="govuk-fieldset__legend smbc-add-another--legend govuk-fieldset__legend--m">
+<fieldset class=" govuk-fieldset">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
         Person
     </legend>
-    <button data-prevent-double-click="true" class="govuk-button govuk-button--secondary smbc-button__remove--add-another" id="remove-0" name="remove-0" 
-    data-module="govuk-button">
-        Remove
-    </button>
     <div class="govuk-form-group ">
-      <label class="govuk-label govuk-label--m" for="firstName:0:">
-        First name
-      </label>
-      <input class="govuk-input" id="firstName:0:" maxlength="60" name="firstName:0:" spellcheck="false" type="text" value="michael">
-    </div>
-</fieldset>
+        <label class="govuk-label govuk-label--m" for="firstName:1:">
+            First name
+        </label>
+        <input class="govuk-input" id="firstName:1:" maxlength="60" name="firstName:1:" spellcheck="false" type="text" value="i">
+   </div>
+<button data-prevent-double-click="true" class="govuk-button smbc-button--link smbc-!-align-left govuk-!-margin-bottom-9" id="remove-1" name="remove-1" data-module="govuk-button">
+    Remove
+</button>
 ```
 
 # Example
