@@ -1,13 +1,11 @@
 # Add Another
 There are the following classes added :
-* append the class `smbc-add-another--fieldset`
-* append the class  `smbc-add-another--legend`
-* append the class  `smbc-button__remove--add-another`
+* append the class `govuk-!-margin-bottom-9`
+* append the class  `smbc-!-align-left`
 
 These classes changes:
-* `position, top , right` for remove button
-* `position` for fieldset
-* `margin-bottom, width and float` for legend
+* `text-align` for remove button
+* `margin-bottom` for remove button
 
 # Implementation example
 ```html
