@@ -24,6 +24,7 @@ These classes changes:
 <button data-prevent-double-click="true" class="govuk-button smbc-button--link smbc-!-align-left govuk-!-margin-bottom-9" id="remove-1" name="remove-1" data-module="govuk-button">
     Remove
 </button>
+</fieldset>
 ```
 
 # Example
