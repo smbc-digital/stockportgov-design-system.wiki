@@ -6,15 +6,15 @@ data-module="smbc-accordion"
 
 The following is an example of the HTML structure for an Accordion Component
 ```
-<div **data-module="smbc-accordion"**>
-  <div **data-section="smbc-accordion"**>
-    <header **class="smbc-accordion__header"**> // or DIV
+<div data-module="smbc-accordion">
+  <div data-section="smbc-accordion">
+    <header class="smbc-accordion__header"> // or DIV
       <p>Some Title or Text to give some idea to content</p> // or any other html element
     </header>
-    <div **class="smbc-accordion__item"**>
+    <div class="smbc-accordion__item">
       <p>Some very interesting text, content, link, etc.</p> // or any other element that will be hidden
     </div>
-    <div **class="smbc-accordion__item"**>
+    <div class="smbc-accordion__item">
       <p>Some very interesting text, content, link, etc.</p> // or any other element that will be hidden
     </div>
     ...etc.
