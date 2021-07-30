@@ -1,6 +1,7 @@
 - [Accessibility](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accessibility)
   - [JavaScript not enabled](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accessibility#javascript-not-enabled-in-a-browser)
 - [Components](https://github.com/smbc-digital/stockportgov-design-system/wiki/Components)
+  - [Accordion](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accordion)
   - [Add another](https://github.com/smbc-digital/stockportgov-design-system/wiki/Add-another)
   - [Back link](https://github.com/smbc-digital/stockportgov-design-system/wiki/Back-link)
   - [Breadcrumbs](https://github.com/smbc-digital/stockportgov-design-system/wiki/Breadcrumbs)
