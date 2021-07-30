@@ -5,7 +5,7 @@ data-module="smbc-accordion"
 ```
 
 The following is an example of the HTML structure for an Accordion Component
-
+```
 <div **data-module="smbc-accordion"**>
   <div **data-section="smbc-accordion"**>
     <header **class="smbc-accordion__header"**> // or DIV
@@ -20,3 +20,4 @@ The following is an example of the HTML structure for an Accordion Component
     ...etc.
   </div>
 </div>
+```
