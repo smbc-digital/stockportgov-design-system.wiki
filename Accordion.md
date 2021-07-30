@@ -3,6 +3,10 @@ There is an associated JS module which handles showing/hiding of items within se
 ```
 data-module="smbc-accordion"
 ```
+...and a data-section attribute to a section of the Accordion, which should contain a "header/title", and one or more "items".
+```
+data-module="smbc-accordion"
+```
 
 The following is an example of the HTML structure for an Accordion Component
 ```
