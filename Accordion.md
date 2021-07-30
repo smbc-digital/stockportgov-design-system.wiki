@@ -5,7 +5,7 @@ data-module="smbc-accordion"
 ```
 ...and a data-section attribute to a section of the Accordion, which should contain a "header/title", and one or more "items".
 ```
-data-module="smbc-accordion"
+data-section="smbc-accordion"
 ```
 The section header is discovered through the use of a class "smbc-accordion__header", and a ICON element is placed just on the inside, before any other element, so essentially a left aligned icon. ( not yet configurable to be right aligned ).
 
