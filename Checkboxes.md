@@ -14,7 +14,7 @@ To read about the **known accessibility issues**, scroll halfway down the page t
 
 **Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
 
-Check **GOV.UK Design System backlog** and **Design Patterns** for **further updates**:
+Check **GOV.UK Design System backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
 **Design System backlog:** https://github.com/alphagov/govuk-design-system-backlog/issues/37
 <br>
