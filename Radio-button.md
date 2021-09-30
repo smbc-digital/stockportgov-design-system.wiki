@@ -16,6 +16,6 @@ To read about the **known accessibility issues**, scroll halfway down the page t
 
 Check **GOV.UK Design System backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
-[Design System GitHub backlog](https://github.com/alphagov/govuk-design-system-backlog/issues/37)
+[GitHub GOV.UK Design System backlog](https://github.com/alphagov/govuk-design-system-backlog/issues/37)
 <br>
 [GOV.UK Design System radio button component](https://design-system.service.gov.uk/components/radios/)
