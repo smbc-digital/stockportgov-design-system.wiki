@@ -6,16 +6,16 @@ There are some **known accessibility issues** for conditionally revealing a rela
 
 However, use the guidance on this component for how to use them:
 <br>
-**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
 
 GOV.UK are learning more about how conditionally revealed questions should be used, so this guidance will need updating when further information is provided by GOV.UK. 
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following link:
 
-**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
 
 Check **GOV.UK Design System backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
-**Design System backlog:** https://github.com/alphagov/govuk-design-system-backlog/issues/37
+[Design System GitHub backlog](https://github.com/alphagov/govuk-design-system-backlog/issues/37)
 <br>
-**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
