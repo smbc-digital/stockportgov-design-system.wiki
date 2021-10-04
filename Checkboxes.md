@@ -4,7 +4,7 @@ There are no overrides for checkboxes. Implementation should follow the [GOV.UK 
 
 There are some **known accessibility issues** for conditionally revealing a related question on the Checkbox component that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/). 
 
-However, use the guidance on this component for how to use them:
+However, use the current guidance on this component for how to use them:
 <br>
 [GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
 
