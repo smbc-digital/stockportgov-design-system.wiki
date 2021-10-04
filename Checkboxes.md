@@ -8,7 +8,7 @@ However, use the current guidance on this component for how to use them:
 <br>
 [GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
 
-**The guidance on this GitHub page will need updating when further information is provided by GOV.UK.**
+**The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.**
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following link:
 
