@@ -7,8 +7,8 @@ There are some **known accessibility issues** for conditionally revealing a rela
 However, use the guidance on this component for how to use them:
 <br>
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
-
-This guidance will need updating when further information is provided by GOV.UK. 
+<br>
+**The guidance on this GitHub page will need updating when further information is provided by GOV.UK.** 
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following link:
 
