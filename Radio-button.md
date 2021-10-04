@@ -8,7 +8,7 @@ However, use the guidance on this component for how to use them:
 <br>
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 
-GOV.UK are learning more about how conditionally revealed questions should be used, so this guidance will need updating when further information is provided by GOV.UK. 
+This guidance will need updating when further information is provided by GOV.UK. 
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following link:
 
