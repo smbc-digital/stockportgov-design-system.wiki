@@ -5,9 +5,9 @@ There are no overrides for inset text. Implementation should follow the [GOV.UK 
 # When to use this component
 
 Use the inset text component to differentiate a block of text from the content that surrounds it, for example:
-quotes
-examples
-additional information about the page
+* quotes
+* examples
+* additional information about the page
 
 # When not to use this component
 
