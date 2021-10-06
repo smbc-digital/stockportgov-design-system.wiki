@@ -7,3 +7,4 @@ Guidance for how to use inset text is on the [GOV.UK Inset text component page](
 Inset text sits below the question and above hint text (if there's hint text on the question).
 
 Full stop at the end of the inset text.
+
