@@ -8,4 +8,4 @@ Guidance for how to use warning text is on the [GOV.UK Warning text component pa
 
 Warning text should appear below the H1 question and above the hint text. 
 
-Full stop at the end of warning text
+Full stop at the end of warning text.
