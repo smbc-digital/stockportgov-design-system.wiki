@@ -6,6 +6,6 @@ Guidance for how to use warning text is on the [GOV.UK Warning text component pa
 
 **Do not** have all 3 together - warning text, inset text and hint text. You can have warning text with hint text, for example. 
 
-Warning text should appear below the H1 and above the hint text. 
+Warning text sits below the question and above hint text (if there's hint text on the question).
 
 Full stop at the end of warning text.
