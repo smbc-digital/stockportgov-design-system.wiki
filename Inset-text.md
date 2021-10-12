@@ -17,5 +17,5 @@ The combinations would be either:
 
 Inset text sits below the question and above Hint text (if there's Hint text on the question).
 
-Full stop at the end of the inset text.
+Full stop at the end of the Inset text.
 
