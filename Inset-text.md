@@ -1,6 +1,6 @@
 # Inset text
 
-There are no overrides for Inset text. Implementation should follow the [GOV.UK guidelines for inset text](https://design-system.service.gov.uk/components/inset-text/).
+There are no overrides for Inset text. Implementation should follow the [GOV.UK guidelines for Inset text](https://design-system.service.gov.uk/components/inset-text/).
 
 Guidance for how to use Inset text is on the [GOV.UK Inset text component page](https://design-system.service.gov.uk/components/inset-text/). 
 
