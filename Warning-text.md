@@ -1,6 +1,6 @@
 # Warning text
 
-There are no overrides for Warning text. Implementation should follow the [GOV.UK guidelines for warning text](https://design-system.service.gov.uk/components/warning-text/).
+There are no overrides for Warning text. Implementation should follow the [GOV.UK guidelines for Warning text](https://design-system.service.gov.uk/components/warning-text/).
 
 Guidance for how to use Warning text is on the [GOV.UK Warning text component page](https://design-system.service.gov.uk/components/warning-text/). 
 
