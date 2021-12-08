@@ -18,7 +18,7 @@
   - [File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload)
   - [Footer](https://github.com/smbc-digital/stockportgov-design-system/wiki/Footer)
   - [Header](https://github.com/smbc-digital/stockportgov-design-system/wiki/Header)
-- [Hint text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Hint-text)
+  - [Hint text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Hint-text)
   - [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
   - [Map](https://github.com/smbc-digital/stockportgov-design-system/wiki/Map)
   - [Multiple File upload](https://github.com/smbc-digital/stockportgov-design-system/wiki/Multiple-File-upload)
