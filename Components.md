@@ -22,6 +22,7 @@ Individual components can be used in multiple different [patterns](https://githu
 * [Header](https://github.com/smbc-digital/stockportgov-design-system/wiki/Header)
 * [Inset text](https://github.com/smbc-digital/stockportgov-design-system/wiki/Inset-text)
 * [Map](https://github.com/smbc-digital/stockportgov-design-system/wiki/Map)
+* [Notification banner](https://github.com/smbc-digital/stockportgov-design-system/wiki/Notification-banner)
 * [Panel](https://github.com/smbc-digital/stockportgov-design-system/wiki/Panel)
 * [Phase banner](https://github.com/smbc-digital/stockportgov-design-system/wiki/Phase-banner)
 * [Radio button](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button)
