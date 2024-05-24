@@ -1,6 +1,6 @@
 # Typography
 
-The majority of the implementation for the typography has remained the same, see [gov.uk-typography](https://design-system.service.gov.uk/styles/typography/) for a full reference.
+The majority of the implementation for the typography has remained the same, see [gov.uk-type-scale](https://design-system.service.gov.uk/styles/type-scale/) for a full reference.
 
 Changes that have been made:
 * The default font-family is now: `Public Sans`
@@ -13,7 +13,7 @@ We've done some research on the GOV.UK design system and it seems they have a di
 * H2: "-m" = 24pt
 * H3: "-s" = 19pt 
 
-It's good to note that the full GOV.UK typography scale goes from 14px up to 80px on large screens. These headings sizes could be overridden to mostly be used on IAG and start pages:
+It's good to note that the full GOV.UK typography scale goes from 16px up to 80px on large screens. These headings sizes could be overridden to mostly be used on IAG and start pages:
 
 * govuk-!-font-size-80
 * govuk-!-font-size-48
@@ -22,7 +22,6 @@ It's good to note that the full GOV.UK typography scale goes from 14px up to 80p
 * govuk-!-font-size-24
 * govuk-!-font-size-19
 * govuk-!-font-size-16
-* govuk-!-font-size-14
 
 ## My Account
 
